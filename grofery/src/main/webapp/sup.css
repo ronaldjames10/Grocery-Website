@@ -1,0 +1,82 @@
+@charset "ISO-8859-1";
+@charset "ISO-8859-1";
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    max-width: 650px;
+    height: fit-content;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-container {
+    padding: 20px;
+}
+
+.input-name {
+    margin-bottom: 15px;
+}
+
+.input-name i {
+    margin-right: 10px;
+}
+
+.name {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.security {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.chkbtn {
+    margin-right: 5px;
+}
+
+.button {
+    background-color: green;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+.radio-label {
+    display: flex;
+    align-items: center;
+    margin-right:95%;
+}
+
+.radio-label input {
+    margin-right: 5px;
+}
+

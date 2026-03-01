@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+body{
+    font-family: 'Oswald', sans-serif;
+}
+
+
+
+footer{
+    
+    width:100%;
+    padding: 2rem;
+    background: linear-gradient(135deg, #0e0d0d 50%, #fff 200%);
+        }
+.all-items{
+    
+    display: flex;
+    justify-content:center;
+    align-items:center;
+}
+.item-list{
+    /*border: 2px solid red;*/
+    width: 25%;
+    padding: 7px;
+}
+.info{
+    color:#fff;
+}
+.item-title{
+    font-size: 1.5rem;
+    font-weight: 600;
+    color:lightgreen;
+}
+.item-list ul{
+    list-style:none;
+    min-height: 135px;
+}
+.item{
+    margin-bottom:5px;
+}
+.item a{
+    text-decoration: none;
+    font-size:1rem;
+    color:#fff;
+
+}
+.follow-item{
+    
+    display: flex;
+}
+.follow-icon a i{
+    font-size:2.1rem;
+    margin-right: 11px;
+}
+.copyrights{
+    text-align: center;
+    color: #fff;
+}
+.copyrights a{
+    color: blue;
+}
